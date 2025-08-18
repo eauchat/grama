@@ -13,6 +13,12 @@
      * Another bugfix -->
 
 
+# v0.5.5
+## 2025-08-18
+
+1. [](#new)
+    * Added simple form page template.
+
 # v0.5.4
 ## 2024-06-25
 
