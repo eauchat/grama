@@ -13,6 +13,12 @@
      * Another bugfix -->
 
 
+# v0.5.6
+## 2026-12-12
+
+1. [](#new)
+    * Added "go to top" arrow in post.
+
 # v0.5.5
 ## 2025-08-18
 
