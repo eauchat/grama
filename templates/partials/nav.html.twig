@@ -30,7 +30,10 @@
   {% endif %}
 
   {# post title (useful in post page) #}
-  <span class="mtp-nav--post_title">{{ page.header.title|raw }}</span>
+  <span class="mtp-nav--post_title">
+    <span title="Go to top" onClick="(function(){ $('.grama-body').animate({ scrollTop: 0 }); })()" class="mtp-nav--post_title--gototop">⭡</span>
+    {{ page.header.title|raw }}
+  </span>
 
 </div>
 
