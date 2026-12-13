@@ -112,3 +112,10 @@ form:
         mode: css
       label: Pages stylesheet
       help: CSS that will be added inline to every page
+    script:
+      toggleable: true
+      type: editor
+      codemirror:
+        mode: js
+      label: Pages additional code
+      help: JS that will be added inline to every page

@@ -42,6 +42,7 @@ The following table lists the available global options grama proposes:
 | background-image      | string | ""            | any string        | path to background file to use in all or single page                 |
 | background-size       | string | "cover"       | "cover", "contain"... | CSS background-size attribute to use                             |
 | stylesheet            | string | ""            | any string        | CSS that will be added inline to every page                          |
+| script                | string | ""            | any string        | JS that will be added inline to every page                           |
 | pageStylesheet        | string | ""            | any string        | use this in page headers to customize the given page stylesheet      |
 
 #### Customize site colors, content width...
