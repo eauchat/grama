@@ -159,6 +159,7 @@ const grama = {
     $(toggleableElement).toggle();
     $(togglingElement).addClass("grama-toggler").click(function () {
       $(toggleableElement).toggle();
+      $(this).toggleClass("grama-toggler-toggled_content_visible");
     });
 
   },
