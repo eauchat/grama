@@ -101,7 +101,7 @@
 
   {# add any custom global or page styles #}
   {% set customStylesGlobal = theme_var("stylesheet") %}
-  {% if customStylesGlobal %}<style>{{customStylesGlobal}}</style>{% endif %}
+  {% if customStylesGlobal %}<style>{{customStylesGlobal|raw}}</style>{% endif %}
   {% set customStylesPage = page.header.pageStylesheet %}
   {% if customStylesPage %}<style>{{customStylesPage}}</style>{% endif %}
 
