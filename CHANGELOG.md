@@ -13,6 +13,13 @@
      * Another bugfix -->
 
 
+# v0.5.7
+## 2026-12-13
+
+1. [](#improved)
+    * Better navbar display on small screens.
+    * Other small improvements for advanced uses.
+
 # v0.5.6
 ## 2026-12-12
 
