@@ -13,6 +13,12 @@
      * Another bugfix -->
 
 
+# v0.5.8
+## 2026-12-13
+
+1. [](#new)
+    * Now it's possible to add some custom js code in each page (directly from theme config).
+
 # v0.5.7
 ## 2026-12-13
 
